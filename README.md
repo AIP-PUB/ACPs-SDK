@@ -1,4 +1,4 @@
-# ACPs SDK
+# ACPs SDK（Deprecated）
 
 Agent Collaboration Protocols（智能体协作协议体系）SDK — ACPs 协议体系的 Python 实现。
 
